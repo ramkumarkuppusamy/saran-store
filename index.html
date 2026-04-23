@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saran Paints</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">Saran Paints</div>
+      <div class="menu">
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- HERO CONTENT -->
+    <div class="hero-content">
+      <h1>Beautiful Spaces Start with the Right Colors</h1>
+      <p>Premium paints for lasting beauty and protection.</p>
+      <button class="button">Explore Products</button>
+    </div>
+
+  </div>
+
+
+  <!-- PRODUCTS SECTION (placeholder, keep yours here) -->
+  <div class="container" id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <!-- your product cards go here -->
+    </div>
+  </div>
+
+
+  <!-- ── CONTACT SECTION ── -->
+  <section class="contact-section" id="contact">
+
+    <!-- Section Header -->
+    <div class="contact-header">
+      <span class="contact-label">Get In Touch</span>
+      <h2>We're Here to <span>Help You</span></h2>
+      <p>Walk into our store or drop us a message — we'll help you find the right paint for every surface.</p>
+    </div>
+
+    <!-- Two-column: Form + Map -->
+    <div class="contact-body">
+
+      <!-- FORM -->
+      <div class="contact-form-wrap">
+        <form id="contactForm" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Arun" required>
+              <span class="error-msg" id="err-fname"></span>
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Kumar">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+91 98765 43210" required>
+            <span class="error-msg" id="err-phone"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="brand">Paint Brand You're Enquiring About</label>
+            <div class="select-wrap">
+              <select id="brand" required>
+                <option value="" disabled selected>Select a brand…</option>
+                <option>Asian Paints</option>
+                <option>Berger Paints</option>
+                <option>Nerolac</option>
+                <option>Dulux</option>
+                <option>Indigo Paints</option>
+                <option>Shalimar</option>
+                <option>Other</option>
+              </select>
+              <span class="select-arrow">▾</span>
+            </div>
+            <span class="error-msg" id="err-brand"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" placeholder="Tell us about your requirement — quantity, surface type, colour…" required></textarea>
+            <span class="error-msg" id="err-message"></span>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Enquiry →</button>
+
+        </form>
+      </div>
+
+      <!-- MAP -->
+      <div class="contact-map-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62624.72584543574!2d78.76956!3d11.74168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babd3b9c4cf3f4d%3A0x5a5cf9a3e1e1a06f!2sKallakurichi%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1714000000000!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Saran Paints Location">
+        </iframe>
+        <div class="map-card">
+          <h4>📍 Saran Paints</h4>
+          <p>Main Bazaar Road, Kallakurichi<br>Tamil Nadu – 606202</p>
+          <p class="map-hours">Mon – Sat &nbsp;|&nbsp; 9 AM – 7 PM</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Info strip -->
+    <div class="contact-info-strip">
+      <div class="info-item">
+        <div class="info-icon">📞</div>
+        <div>
+          <h5>Call Us</h5>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">✉️</div>
+        <div>
+          <h5>Email Us</h5>
+          <p>saranpaints@email.com</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🕘</div>
+        <div>
+          <h5>Store Hours</h5>
+          <p>Mon – Sat: 9 AM – 7 PM &nbsp;|&nbsp; Sun: 10 AM – 4 PM</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-main">
+
+      <!-- Brand -->
+      <div class="footer-col footer-brand">
+        <div class="footer-logo">Saran <span>Paints</span></div>
+        <p>Your trusted local dealer for premium paint brands in Kallakurichi. Honest advice and the right colour for every surface.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram">in</a>
+          <a href="#" class="social-link" aria-label="WhatsApp">W</a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h6>Quick Links</h6>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#contact">Find Us on Map</a></li>
+        </ul>
+      </div>
+
+      <!-- Paint Types -->
+      <div class="footer-col">
+        <h6>Paint Types</h6>
+        <ul>
+          <li><a href="#">Interior Paints</a></li>
+          <li><a href="#">Exterior Paints</a></li>
+          <li><a href="#">Primers &amp; Putty</a></li>
+          <li><a href="#">Waterproofing</a></li>
+          <li><a href="#">Wood &amp; Metal Finish</a></li>
+          <li><a href="#">Enamel Paints</a></li>
+        </ul>
+      </div>
+
+      <!-- Brands -->
+      <div class="footer-col">
+        <h6>Brands We Carry</h6>
+        <div class="brand-tags">
+          <span class="brand-tag">Asian Paints</span>
+          <span class="brand-tag">Berger</span>
+          <span class="brand-tag">Nerolac</span>
+          <span class="brand-tag">Dulux</span>
+          <span class="brand-tag">Indigo Paints</span>
+          <span class="brand-tag">Shalimar</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Saran Paints, Kallakurichi. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">
+    <span id="toast-msg">✅ Enquiry sent! We'll call you back shortly.</span>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
